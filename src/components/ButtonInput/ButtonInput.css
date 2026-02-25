@@ -1,0 +1,24 @@
+.bottom-input {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  background: #111;
+  border-radius: 20px;
+  padding: 6px;
+}
+
+.bottom-input input {
+  background: none;
+  border: none;
+  color: white;
+  padding: 6px;
+  width: 260px;
+}
+
+.bottom-input button {
+  background: none;
+  color: white;
+  cursor: pointer;
+}

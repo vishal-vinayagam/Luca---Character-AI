@@ -1,0 +1,27 @@
+.menu {
+  position: relative;
+}
+
+.arrow {
+  background: none;
+  color: white;
+  border: transparent;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.menu-box {
+  position: absolute;
+  top: 30px;
+  background: black;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-box button {
+  background: none;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}

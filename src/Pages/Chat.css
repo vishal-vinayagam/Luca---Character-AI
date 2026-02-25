@@ -1,0 +1,84 @@
+.chat-page {
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== CHAT BODY ===== */
+.chat-container {
+  flex: 1;
+  padding: 80px 16px 90px;
+  overflow-y: auto;
+}
+
+/* ===== CHAT BUBBLES ===== */
+.chat-bubble {
+  max-width: 70%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+.chat-bubble.user {
+  background: #1f1f1f;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.chat-bubble.assistant {
+  background: #111;
+  border: 1px solid #333;
+  align-self: flex-start;
+}
+
+/* ===== INPUT BAR ===== */
+.chat-input {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  background: #111;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #333;
+}
+
+.chat-input input {
+  width: 260px;
+  background: none;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+.chat-input button {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===== RIGHT ICONS ===== */
+.right-buttons {
+  position: fixed;
+  right: 12px;
+  top: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.right-buttons button {
+  background: rgba(0,0,0,0.6);
+  border: 1px solid #444;
+  color: white;
+  cursor: pointer;
+  padding: 6px;
+}
